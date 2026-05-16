@@ -24,7 +24,7 @@
 | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
 | [данные] | 0 | [данные] | [данные] | [данные] / [данные] | **[данные]** | **[данные]** |
 
-📄 **[Скачать HTML-отчет Locust (1 ядро)](https://github.com/user-attachments/files/27839474/windows_test.html)**
+📄 **[Скачать HTML-отчет Locust (1 ядро)](https://github.com/user-attachments/files/27839527/server_warmup.html)**
 
 <details>
   <summary><b>Данные docker stats на 2-й минуте теста</b></summary>
@@ -73,7 +73,7 @@
 | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
 | [данные] | [кол-во] | [данные] | [данные] | [данные] / [данные] | **[данные]** | **[данные]** |
 
-📄 **[Скачать HTML-отчет Locust (Стресс-тест 4 ядра)](https://github.com/user-attachments/files/27839474/windows_test.html)**
+📄 **[Скачать HTML-отчет Locust (Стресс-тест 4 ядра)](https://github.com/user-attachments/files/27839527/server_warmup.html)**
 
 <details>
   <summary><b>Данные docker stats на 2-й минуте теста</b></summary>
@@ -122,7 +122,7 @@
 | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
 | [данные] | [кол-во] | [данные] | [данные] | [данные] / [данные] | **[данные]** | **[данные]** |
 
-📄 **[Скачать HTML-отчет Locust (Смешанная нагрузка)](https://github.com/user-attachments/files/27839474/windows_test.html)**
+📄 **[Скачать HTML-отчет Locust (Смешанная нагрузка)](https://github.com/user-attachments/files/27839527/server_warmup.html)**
 
 <details>
   <summary><b>Данные docker stats на 2-й минуте теста</b></summary>
